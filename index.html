@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة لونا أبو صلاح — مناقشة مشروع التخرج</title>
+<meta name="description" content="دعوةٌ خاصة من لونا أبو صلاح لحضور مناقشة مشروع التخرج، الاثنين 21 ديسمبر 2026، الساعة 12:00 ظهرًا.">
+<meta name="theme-color" content="#733645">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="دعوة لونا أبو صلاح — مناقشة مشروع التخرج">
+<meta property="og:description" content="بين لغتين وكثيرٍ من الأسئلة… دعوةٌ خاصة من لونا.">
+<!-- After deploying, add: <meta property="og:image" content="https://YOUR-SITE/assets/og.png"> (1200x630) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.scene{display:none}.page[hidden]{display:flex!important}[data-r],.card,.arch,.bars{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<!-- Screen 1: envelope -->
+<section class="scene" id="scene">
+  <button class="env" id="envelope" type="button" aria-label="اضغطي لفتح الدعوة — دعوةٌ خاصة من لونا">
+    <span class="env-base">
+      <img src="assets/env-base.webp" alt="" onerror="this.onerror=null;this.src='env-base.webp'" decoding="async" fetchpriority="high">
+      <span class="env-text">دعوةٌ خاصة من لونا</span>
+      <span class="env-en" lang="en" dir="ltr">Luna Abu Salah</span>
+      <span class="hint" id="hint">اضغطي لفتح الدعوة</span>
+    </span>
+    <span class="env-flap env-left"><img src="assets/env-left.webp" alt="" onerror="this.onerror=null;this.src='env-left.webp'" decoding="async" fetchpriority="high"></span>
+    <span class="env-flap env-right"><img src="assets/env-right.webp" alt="" onerror="this.onerror=null;this.src='env-right.webp'" decoding="async" fetchpriority="high"></span>
+    <span class="ring" aria-hidden="true"></span>
+  </button>
+</section>
+
+<!-- Screen 2: invitation -->
+<main class="page" id="invitation" hidden>
+  <article class="card">
+    <img class="arch" src="assets/frame-top.webp" alt="" width="900" height="620" decoding="async" onerror="this.onerror=null;this.src='frame-top.webp'">
+    <span class="bars" aria-hidden="true"></span>
+    <div class="inner">
+      <p class="intro" data-r>دعوةٌ خاصة من لونا</p>
+      <h1 class="name" data-r>لونا أبو صلاح</h1>
+      <p class="name-en" lang="en" dir="ltr" data-r>Luna Abu Salah</p>
+      <div class="rule" data-r aria-hidden="true"><i></i></div>
+      <h2 class="heading" data-r>مناقشة مشروع التخرج</h2>
+      <p class="message" data-r>بين لغتين وكثيرٍ من الأسئلة، سارت رحلتي في هذا المشروع. ويسعدني أن أشارككم اللحظة التي أقدّم فيها ما وصلتُ إليه.</p>
+      <p class="spec" data-r id="spec">الأدب الإنجليزي — فرعي الترجمة</p>
+
+      <section class="project" data-r aria-labelledby="pl">
+        <p class="label" id="pl">عنوان المشروع</p>
+        <p class="title-en" lang="en" dir="ltr" id="title">Visual Conceptual Metaphors in Literary Translation: The Perspectives of Congenitally Blind Translators</p>
+      </section>
+
+      <section class="when" data-r aria-label="موعد المناقشة ومكانها">
+        <div class="d-row"><img class="ico" src="assets/icon-date.png" alt="" width="40" height="40" decoding="async" onerror="this.onerror=null;this.src='icon-date.png'"><span class="vl" aria-hidden="true"></span><div><p class="label">التاريخ</p><p class="val" id="dateText">الاثنين، 21 ديسمبر 2026</p></div></div>
+        <div class="d-row"><img class="ico" src="assets/icon-time.png" alt="" width="40" height="40" decoding="async" onerror="this.onerror=null;this.src='icon-time.png'"><span class="vl" aria-hidden="true"></span><div><p class="label">الوقت</p><p class="val" id="timeText">12:00 ظهرًا</p></div></div>
+        <div class="d-row"><img class="ico" src="assets/icon-place.png" alt="" width="40" height="40" decoding="async" onerror="this.onerror=null;this.src='icon-place.png'"><span class="vl" aria-hidden="true"></span><div><p class="label">المكان</p><p class="val" id="venue">قاعة المناقشات — [اسم الجامعة]</p></div></div>
+      </section>
+
+      <section class="count" data-r aria-label="العدّ التنازلي">
+        <div class="count-grid" id="grid" role="timer" aria-live="off">
+          <div><b id="d">00</b><span>أيام</span></div>
+          <div><b id="h">00</b><span>ساعات</span></div>
+          <div><b id="m">00</b><span>دقائق</span></div>
+          <div><b id="s">00</b><span>ثوانٍ</span></div>
+        </div>
+        <p class="now" id="now" hidden>حان موعد اللقاء</p>
+        <p class="after" id="after" hidden>كان يومًا جميلًا بمشاركتكم.</p>
+      </section>
+
+      <p class="closing" data-r>وجودكم يعني لي الكثير.</p>
+      <div class="sign" data-r>
+        <p class="sign-ar">لونا أبو صلاح</p>
+        <p class="sign-en" lang="en" dir="ltr">Luna Abu Salah</p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
