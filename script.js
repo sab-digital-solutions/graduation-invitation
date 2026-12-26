@@ -6,10 +6,10 @@ const CONFIG = {
 venueName: "قسم اللغة الإنجليزية – قاعة رقم 23120",
   specialization: "تخصص أدب إنجليزي — فرعي ترجمة",
   projectTitle: "Visual Conceptual Metaphors in Literary Translation: The Perspectives of Congenitally Blind Translators",
-  date: "2027-01-06",
+  date: "2027-01-05",
   time: "12:40",
   timezone: "Asia/Hebron",
-  dateText: "الأربعاء، 6 يناير 2027",
+  dateText: "الأربعاء، 5 يناير 2027",
   timeText: "12:40 – 01:10 ظهرًا",
   afterMessageHoursFromStart: 12
 };
