@@ -9,7 +9,7 @@ venueName: "قسم اللغة الإنجليزية – قاعة رقم 23120",
   date: "2027-01-05",
   time: "12:40",
   timezone: "Asia/Hebron",
-  dateText: "الأربعاء، 5 يناير 2027",
+  dateText: "الثلاثاء، 5 يناير 2027",
   timeText: "12:40 – 01:10 ظهرًا",
   afterMessageHoursFromStart: 12
 };
