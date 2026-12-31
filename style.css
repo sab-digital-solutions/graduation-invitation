@@ -131,7 +131,7 @@ body::before{content:"";position:fixed;inset:0;background:var(--grain);opacity:.
 @media (max-width:600px){.page{padding:0}.card{box-shadow:none}}
 @media (max-width:360px){.ico{width:34px;height:34px}.d-row{gap:.6rem}}
 .site-footer {
-  direction: ltr;
+  direction: ltr !important;
   unicode-bidi: isolate;
   text-align: center;
   font-size: 9px;
@@ -141,5 +141,5 @@ body::before{content:"";position:fixed;inset:0;background:var(--grain);opacity:.
   letter-spacing: 0;
   width: 100%;
   box-sizing: border-box;
-  white-space: normal;
+  white-space: nowrap;
 }
